@@ -1,0 +1,98 @@
+.container{
+    border: 2px solid red;
+    margin: 0 auto;
+    width: 1200px;
+    padding: 10px;
+    max-width: 800px;
+}
+.card{
+    padding: 10px;
+    border: 2pxsolid red;
+    width: 32%;
+    height: 200px;
+    display: inline-block;
+}
+.card-1{
+    width: 97%;
+    display: inline-block;
+    border: 2px solid red;
+    margin-bottom: 2px;
+    background-color: purple;
+}
+.card-2{
+    width: 46.8%;
+    display: inline-block;
+    border: 2px solid red;
+    margin-bottom: 2px;
+    background-color: rgb(102, 65, 102);
+}
+.card-3{
+    width: 30%;
+    display: inline-block;
+    border: 2px solid red;
+    margin-bottom: 2px;
+    background-color: rgb(230, 109, 230);
+}
+.card-4{
+    width: 21.6%;
+    display: inline-block;
+    border: 2px solid red;
+    margin-bottom: 2px;
+    background-color: rgb(88, 134, 65);
+}
+.card-5{
+    width: 16.6%;
+    display: inline-block;
+    border: 2px solid red;
+    margin-bottom: 2px;
+    background-color: rgb(162, 119, 44);
+}
+.card-6{
+    border: 2px solid red;
+    width: 13.3%;
+    display: inline-block;
+    margin-bottom: 2px;
+    background-color: rgb(97, 4, 97);
+}
+.card-7{
+    width: 10.9%;
+    display: inline-block;
+    border: 2px solid red;
+    margin-bottom: 2px;
+    background-color: rgb(92, 65, 101);
+}
+.card-8{
+    width: 9.1%;
+    display: inline-block;
+    border: 2px solid red;
+    margin-bottom: 2px;
+    background-color: rgb(137, 48, 48);
+}
+.card-9{
+    width: 7.7%;
+    display: inline-block;
+    border: 2px solid red;
+    margin-bottom: 2px;
+    background-color: rgb(100, 136, 92);
+}
+.card-10{
+    width: 6.6%;
+    display: inline-block;
+    border: 2px solid red;
+    margin-bottom: 2px;
+    background-color: rgb(86, 117, 43);
+}
+.card-11{
+    width: 5.7%;
+    display: inline-block;
+    border: 2px solid red;
+    margin-bottom: 2px;
+    background-color: rgb(163, 46, 172);
+}
+.card-12{
+    width: 4.9%;
+    display: inline-block;
+    border: 2px solid red;
+    margin-bottom: 2px;
+    background-color: rgb(112, 164, 7);
+}
